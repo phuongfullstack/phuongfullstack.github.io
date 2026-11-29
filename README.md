@@ -19,8 +19,8 @@ public sealed record Engineer
     string[] Core     = [".NET", "C#", "TypeScript"];
     string[] Frontend = ["React", "Next.js", "Angular"];
     string[] AlsoUsed = ["Vue 3", "Svelte", "Ember", "VanillaJS"];
-    string[] Cloud    = ["Azure", "AWS", "Docker", "Terraform"];
-    string[] Domains  = ["Healthcare", "Fintech", "Procurement SaaS",
+    string[] Cloud    = ["Azure", "AWS", "Cloudflare", "Terraform"];
+    string[] Domains  = ["Travel", "Healthcare", "Fintech", "Procurement SaaS",
                          "Public Sector", "Education", "Gaming",
                          "PropTech", "Data Platforms", "Blockchain"];
     string   English  = "Upper Intermediate (B2)";
@@ -33,7 +33,11 @@ Deep backend expertise in **.NET** with clean / layered / hexagonal architecture
 across **React / Next.js, Angular, Vue and Svelte**, and cloud-native on **Azure and AWS** with IaC,
 CI/CD and structured observability.
 
-**Currently** architect engineer on an AI-driven enterprise procurement platform (team of 10):
+**Currently** building Travel Suite solo as full-stack developer and product owner (Sep 2026 – present): a hotel and
+domestic tour booking platform with internal operations, on Cloudflare Workers, Next.js and PostgreSQL, with payOS/VietQR
+payments, a VAT-ready ledger and an omnichannel CRM.
+
+**Also** architect engineer on an AI-driven enterprise procurement platform (team of 10):
 .NET microservices and Next.js micro-frontends, infrastructure for the whole project in Terraform
 on Azure, OAuth2/OIDC via Auth0, k6 load tests and Playwright E2E across four environments.
 
@@ -48,13 +52,13 @@ Counted from the dated project history in my CV, not rounded up.
 
 | | | | |
 |---|---|---|---|
-| **118** months of .NET in production | **17** projects delivered | **12** people in the largest team | **10** domains |
+| **118** months of .NET in production | **18** projects delivered | **12** people in the largest team | **11** domains |
 
 **Months of project time per technology** &mdash; parallel projects mean these sum past the 98 months of dated project history:
 
 ```
 .NET / C#          ████████████████████████████████████████  118
-TypeScript         █████████████████████████                  73
+TypeScript         ██████████████████████████                 76
 Entity Framework   ████████████████████                       60
 Azure              ███████████████████                        57
 Angular            █████████████████                          49
@@ -154,7 +158,7 @@ Serilog            ██████████                               
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 ![Codacy](https://img.shields.io/badge/Codacy-222F29?style=flat-square&logo=codacy&logoColor=white)
 
-**AI engineering tools**
+**AI developer tools**
 
 ![Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
@@ -167,6 +171,7 @@ Serilog            ██████████                               
 
 | Years | Setting | Focus |
 | --- | --- | --- |
+| **2026 – present** | Sole full-stack developer & product owner | Travel Suite: hotel and tour booking platform with internal operations, on Cloudflare Workers |
 | **2025 – present** | Architect engineer | Enterprise procurement platform: .NET microservices + Next.js micro-frontends, project-wide Terraform/Azure infrastructure, CI/CD, observability |
 | **Jan – May 2026** | Sole full-stack developer | Clinic CRM built from scratch: desktop + web apps, real-time call mirroring and patient lookup, .NET 10, RingCentral, Tebra |
 | **2024 – 2025** | Product delivery partner | Consumer, PropTech, gaming and fintech products; led a small team |
@@ -184,6 +189,7 @@ Client and product work under NDA, so this is the shape of it rather than a proj
 
 | Domain | When | Time | Built with |
 | --- | --- | --- | --- |
+| **Travel & hospitality** | 2026 – present | 3 mo | `TypeScript` `Next.js` `Cloudflare Workers` `PostgreSQL` `payOS` |
 | **Enterprise procurement SaaS** | 2025 – present | 16 mo | `.NET` `Next.js` `Micro-frontends` `Azure` `Terraform` `Auth0` |
 | Healthcare CRM | 2026 | 5 mo | `.NET 10` `React` `Electron` `Azure` `Cloudflare` `RingCentral` `Tebra` |
 | Fintech &amp; fund management | 2024 | 10 mo | `.NET` `Angular` `SQL Server` `Terraform` |
@@ -213,7 +219,8 @@ Happy to walk through any of it in detail — architecture, trade-offs, what bro
   in Terraform across four isolated environments
 - **Team** — code review, mentoring, leading small teams, architect on a team of ten, and writing
   the docs nobody else writes
-- **Tools** — AI-augmented engineering with GitHub Copilot, Cursor, Claude and Windsurf. English: upper intermediate (B2)
+- **AI** — LLM API integration (Google Gemini), cost-capped AI features, AI image generation and forecasting;
+  developer tools: GitHub Copilot, Cursor, Claude and Windsurf. English: upper intermediate (B2)
 
 ---
 
@@ -235,16 +242,17 @@ This repo is the source of [phuongfullstack.github.io](https://phuongfullstack.g
 dependency-free portfolio served straight from GitHub Pages.
 
 ```
-index.html   markup, charts and seven architecture diagrams (inline SVG)
-style.css    design tokens, layout, dark/light themes, chart + motion layer
-main.js      theme toggle, nav, scroll spy, counters, chart draw-in, arch tabs
-assets/      CV PDF
+index.html   markup, chart and nine architecture diagrams (inline SVG)
+style.css    design tokens, editorial layout, light/dark themes, diagrams, chart
+main.js      theme toggle, mobile nav, scroll spy, copy email, reveal + chart draw-in
+cv.html      the CV, rendered to assets/Phuong-Tran-CV.pdf
+assets/      CV PDF and the self-hosted Be Vietnam Pro fonts (SIL OFL)
 ```
 
 The charts are plain HTML and CSS and the diagrams are hand-authored inline SVG &mdash; no
 charting or diagram library. Every animation is gated behind `prefers-reduced-motion`; with
-JavaScript disabled the charts render at full length and all seven architecture models stack
-instead of hiding behind tabs.
+JavaScript disabled the chart renders at full length and every project's details stay one
+click away in native `<details>` elements.
 
 No build step and no runtime dependencies: open `index.html` in a browser, or run
 `python3 -m http.server` in the repo root, to preview changes.
