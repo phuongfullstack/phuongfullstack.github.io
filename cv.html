@@ -110,7 +110,7 @@
   <h2>Summary</h2>
   <p>
     Senior full-stack engineer with 8+ years delivering production web and desktop software for clients in the US,
-    Canada, Europe, Australia, Japan and Malaysia, across healthcare, fintech, consumer and enterprise SaaS. Deep expertise in .NET
+    Canada, Europe, Australia, Japan and Malaysia, across healthcare, fintech, travel, consumer and enterprise SaaS. Deep expertise in .NET
     backends and microservices built on clean and hexagonal architecture, paired with React/Next.js, Angular, Vue and Svelte front ends.
     Owns Azure and AWS platforms end-to-end (infrastructure as code, CI/CD, observability, OAuth2/OIDC), integrates LLMs into
     production features, and leads engineering standards and mentoring for teams of up to 10.
@@ -136,7 +136,23 @@
 
 <section>
   <h2>Experience</h2>
-  <p class="note">Client projects, most recent first. Some engagements ran in parallel.</p>
+  <p class="note">Most recent first. Some engagements ran in parallel.</p>
+
+  <div class="entry">
+    <div class="row">
+      <h3>Ghiền Trip <span>— hotel and domestic tour booking platform (ghientrip.com)</span></h3>
+      <span class="date"><mark>[MMM]</mark> 2026 – Present</span>
+    </div>
+    <div class="role">Sole Full-stack Developer &amp; Product Owner · delivered with AI coding agents</div>
+    <p class="context">Consumer booking site plus internal operations for staff, sales collaborators and suppliers: customer, admin and desk web apps, a staff mobile app and a B2B partner app.</p>
+    <ul>
+      <li>Designed a zone-based architecture on Cloudflare Workers, keeping booking, payment and inventory in one core transaction and consolidating microservices to cut running costs.</li>
+      <li>Built payments and the ledger: payOS/VietQR, refunds, receipts, VAT invoices and Circular 133 bookkeeping.</li>
+      <li>Built CRM and omnichannel tooling: a multi-channel inbox that turns conversations into leads, collaborator commissions, a supplier portal, approval-gated automation and cost-capped AI.</li>
+      <li>Set up automated code review and checklist-driven QA with Playwright across three screen sizes.</li>
+    </ul>
+    <div class="tech"><b>Tech:</b> TypeScript, Next.js, Cloudflare Workers, PostgreSQL, pnpm monorepo, Playwright, payOS, VietQR, OpenStreetMap, <mark>[mobile]</mark></div>
+  </div>
 
   <div class="entry">
     <div class="row">
@@ -249,21 +265,10 @@
     </div>
     <div class="role">Full-stack Developer · Team of 5</div>
     <ul>
-      <li>Built tax-roll correction features and ASP.NET Web APIs on Azure with Serilog and Azure Monitor.</li>
-      <li>Reviewed code, enforced coding standards and mentored junior developers on .NET best practices.</li>
+      <li>Built tax-roll correction features and Azure-hosted ASP.NET Web APIs; reviewed code and mentored junior developers.</li>
     </ul>
   </div>
 
-  <div class="entry">
-    <div class="row">
-      <h3>Legacy Modernization Tooling <span>— 3 projects</span></h3>
-      <span class="date">Jan 2022 – Mar 2023</span>
-    </div>
-    <ul>
-      <li>Sole developer of a legacy-system visualizer (OrientDB graph, ExtJS) and a WPF Git ETL desktop tool.</li>
-      <li>Built the ETL pipeline for a legacy title-order data-conversion MVP (.NET, Svelte, MongoDB).</li>
-    </ul>
-  </div>
 </section>
 
 <section>
@@ -271,34 +276,23 @@
 
   <div class="entry">
     <div class="row">
-      <h3>Cross-platform Desktop App <span>— Electron, personal project</span></h3>
+      <h3>Electron Desktop App &amp; LLM Analysis Tool <span>— personal projects</span></h3>
       <span class="date">In development</span>
     </div>
     <ul>
-      <li>Shared React core with code-signed auto-updates (electron-updater), Supabase auth and data, and Playwright E2E tests.</li>
+      <li>Cross-platform Electron app on a shared React core with code-signed auto-updates, Supabase and Playwright tests.</li>
+      <li>Gemini-based analysis tool backed by .NET 10 APIs and SignalR real-time hubs; deployed on Vercel, Render and Firebase.</li>
     </ul>
-    <div class="tech"><b>Tech:</b> Electron, React, React Router, Vite, Tailwind CSS, Radix UI, TipTap, Supabase, Bun, Playwright, nginx</div>
-  </div>
-
-  <div class="entry">
-    <div class="row">
-      <h3>LLM-Powered Analysis Tool <span>— personal project</span></h3>
-      <span class="date">In development</span>
-    </div>
-    <ul>
-      <li>Gemini-based analysis backed by .NET 10 APIs and SignalR real-time hubs; deployed on Vercel, Render and Firebase.</li>
-    </ul>
-    <div class="tech"><b>Tech:</b> .NET 10, SignalR, Google Gemini API, Next.js, Vercel, Render, Firebase</div>
+    <div class="tech"><b>Tech:</b> Electron, React, Vite, Tailwind CSS, Supabase, .NET 10, SignalR, Google Gemini API, Next.js, Vercel</div>
   </div>
 </section>
 
 <section class="compact">
   <h2>Earlier Experience</h2>
+  <div class="row"><div><b>Legacy Modernization Tooling</b> <span>— solo-built OrientDB/ExtJS system visualizer and WPF Git ETL tool; data-conversion ETL</span></div><span class="date">2022 – 2023</span></div>
   <div class="row"><div><b>Education Management System</b> <span>— set up the stack, CI/CD and coding standards for a 12-person team (.NET, Angular)</span></div><span class="date">2021</span></div>
   <div class="row"><div><b>Point of Sale Desktop App</b> <span>— sales transactions, product lookup and receipts (WPF)</span></div><span class="date">2021</span></div>
-  <div class="row"><div><b>Truck &amp; Equipment Sales System</b> <span>— order tracking and queue prioritization (Angular)</span></div><span class="date">2020</span></div>
-  <div class="row"><div><b>Water Laboratory Management</b> <span>— sample tracking and inter-lab data sharing (AngularJS, .NET)</span></div><span class="date">2019</span></div>
-  <div class="row"><div><b>Telecom Back-Office Portal</b> <span>— Malaysian operator (ASP.NET WebForms)</span></div><span class="date">2019</span></div>
+  <div class="row"><div><b>Enterprise web systems</b> <span>— sales queue, water-lab and telecom back-office systems (Angular, WebForms)</span></div><span class="date">2019 – 2020</span></div>
   <div class="row"><div><b>Decentralized Asset Exchange</b> <span>— Scrum Master and React front end (Solidity, Ethereum)</span></div><span class="date">2018 – 2019</span></div>
 </section>
 
