@@ -158,7 +158,7 @@ Serilog            ██████████                               
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 ![Codacy](https://img.shields.io/badge/Codacy-222F29?style=flat-square&logo=codacy&logoColor=white)
 
-**AI engineering tools**
+**AI developer tools**
 
 ![Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
@@ -219,7 +219,8 @@ Happy to walk through any of it in detail — architecture, trade-offs, what bro
   in Terraform across four isolated environments
 - **Team** — code review, mentoring, leading small teams, architect on a team of ten, and writing
   the docs nobody else writes
-- **Tools** — AI-augmented engineering with GitHub Copilot, Cursor, Claude and Windsurf. English: upper intermediate (B2)
+- **AI** — LLM API integration (Google Gemini), cost-capped AI features, AI image generation and forecasting;
+  developer tools: GitHub Copilot, Cursor, Claude and Windsurf. English: upper intermediate (B2)
 
 ---
 
