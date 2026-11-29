@@ -6,6 +6,10 @@
 <title>Phuong Tran — Resume</title>
 <meta name="description" content="Resume of Phuong Tran, Senior Full-stack Engineer (.NET, Azure, React/Next.js, Angular), Da Nang, Vietnam — open to remote roles.">
 <style>
+  @font-face { font-family: "Source Sans 3"; font-weight: 400; font-style: normal; src: url("assets/fonts/SourceSans3-Regular.ttf") format("truetype"); }
+  @font-face { font-family: "Source Sans 3"; font-weight: 400; font-style: italic; src: url("assets/fonts/SourceSans3-Italic.ttf") format("truetype"); }
+  @font-face { font-family: "Source Sans 3"; font-weight: 600; font-style: normal; src: url("assets/fonts/SourceSans3-SemiBold.ttf") format("truetype"); }
+  @font-face { font-family: "Source Sans 3"; font-weight: 700; font-style: normal; src: url("assets/fonts/SourceSans3-Bold.ttf") format("truetype"); }
   :root {
     --ink: #1a1a1a;
     --muted: #555;
@@ -15,9 +19,9 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { background: #eceff1; }
   body {
-    font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+    font-family: "Source Sans 3", Calibri, Carlito, "Segoe UI", Arial, sans-serif;
     font-size: 10pt;
-    line-height: 1.26;
+    line-height: 1.265;
     color: var(--ink);
   }
   a { color: inherit; text-decoration: none; }
@@ -111,9 +115,9 @@
   <p>
     Senior full-stack engineer with 8+ years delivering production web and desktop software for clients in the US,
     Canada, Europe, Australia, Japan and Malaysia, across healthcare, fintech, travel, consumer and enterprise SaaS. Deep expertise in .NET
-    backends and microservices built on clean and hexagonal architecture, paired with React/Next.js, Angular, Vue and Svelte front ends.
-    Owns Azure and AWS platforms end-to-end (infrastructure as code, CI/CD, observability, OAuth2/OIDC), integrates LLMs into
-    production features, and leads engineering standards and mentoring for teams of up to 10.
+    backends and microservices on clean architecture, with React/Next.js, Angular, Vue and Svelte front ends. Architect for a
+    team of 10 and sole engineer behind two products taken from an empty repo to production, owning Azure, AWS and Cloudflare
+    platforms end-to-end (IaC, CI/CD, observability, OAuth2/OIDC) and integrating LLMs into production features.
   </p>
 </section>
 
@@ -124,13 +128,13 @@
     <dt>Backend</dt><dd>.NET (up to .NET 10), ASP.NET Web API, Entity Framework, SignalR, gRPC, WebSocket</dd>
     <dt>Frontend</dt><dd>React, Next.js, Angular, Vue 3, Svelte, Ember.js, Vite, Tailwind CSS, Kendo UI</dd>
     <dt>Desktop</dt><dd>Electron, WPF, WinForms, UWP</dd>
-    <dt>Cloud &amp; Infra</dt><dd>Azure (App Service, Functions, Service Bus), AWS, GCP, Cloudflare, Terraform, Bicep, Docker</dd>
+    <dt>Cloud &amp; Infra</dt><dd>Azure (Functions, Service Bus), AWS, GCP, Cloudflare Workers, Terraform, Bicep, Docker</dd>
     <dt>CI/CD &amp; Observability</dt><dd>GitHub Actions, Azure DevOps, Application Insights, Serilog, distributed tracing, Grafana, Sentry</dd>
     <dt>Data &amp; Messaging</dt><dd>SQL Server, PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, SQLite, Firebase, RabbitMQ</dd>
     <dt>Architecture</dt><dd>Microservices, Micro-frontends, Clean/Hexagonal, DDD, Event-driven, Serverless, OAuth2/OIDC</dd>
+    <dt>Integrations</dt><dd>payOS/VietQR, Stripe, Apple &amp; Google billing, RingCentral, Tebra, Outseta, Auth0</dd>
     <dt>Testing &amp; Quality</dt><dd>xUnit, NUnit, Moq, Jest, Jasmine, Playwright (E2E), k6 (load), Codacy, Codecov</dd>
-    <dt>AI &amp; LLM</dt><dd>LLM application integration (Google Gemini API), AI-driven analytics and forecasting features</dd>
-    <dt>AI Engineering Tools</dt><dd>GitHub Copilot, Cursor, Claude, Windsurf for AI-augmented design, coding and review</dd>
+    <dt>AI &amp; LLM</dt><dd>LLM integration (Google Gemini), AI analytics; GitHub Copilot, Cursor, Claude, Windsurf</dd>
   </dl>
 </section>
 
@@ -182,9 +186,9 @@
       <li>Built a desktop app (Electron) and a web app (React) from a single TypeScript monorepo, backed by a Clean Architecture .NET 10 API over PostgreSQL.</li>
       <li>Implemented real-time call mirroring from RingCentral telephony, with instant patient lookup when a call comes in.</li>
       <li>Integrated the Tebra practice-management system for patient data, plus RingCentral SMS.</li>
-      <li>Provisioned Azure and Cloudflare infrastructure with Terraform and deployed to production through GitHub Actions CI/CD.</li>
+      <li>Provisioned Azure and Cloudflare infrastructure with Terraform and deployed to production through GitHub Actions.</li>
     </ul>
-    <div class="tech"><b>Tech:</b> .NET 10, EF Core, PostgreSQL, Azure, Cloudflare, React, Electron, TypeScript, SQLite, Auth0, RingCentral, Tebra, Terraform</div>
+    <div class="tech"><b>Tech:</b> .NET 10, PostgreSQL, Azure, Cloudflare, React, Electron, TypeScript, SQLite, Auth0, RingCentral, Tebra, Terraform</div>
   </div>
 
   <div class="entry">
@@ -289,7 +293,7 @@
 
 <section class="compact">
   <h2>Earlier Experience</h2>
-  <div class="row"><div><b>Legacy Modernization Tooling</b> <span>— solo-built OrientDB/ExtJS system visualizer and WPF Git ETL tool; data-conversion ETL</span></div><span class="date">2022 – 2023</span></div>
+  <div class="row"><div><b>Legacy Modernization Tooling</b> <span>— solo-built OrientDB/ExtJS visualizer, WPF Git ETL tool, data-conversion ETL</span></div><span class="date">2022 – 2023</span></div>
   <div class="row"><div><b>Education Management System</b> <span>— set up the stack, CI/CD and coding standards for a 12-person team (.NET, Angular)</span></div><span class="date">2021</span></div>
   <div class="row"><div><b>Point of Sale Desktop App</b> <span>— sales transactions, product lookup and receipts (WPF)</span></div><span class="date">2021</span></div>
   <div class="row"><div><b>Enterprise web systems</b> <span>— sales queue, water-lab and telecom back-office systems (Angular, WebForms)</span></div><span class="date">2019 – 2020</span></div>
