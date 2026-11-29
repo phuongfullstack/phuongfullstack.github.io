@@ -3,6 +3,14 @@
   Light editorial layout with a dark theme. No framework.
 ================================================================*/
 
+/*=============== FONTS ===============*/
+/* Be Vietnam Pro, self-hosted (SIL OFL 1.1, see assets/fonts/OFL.txt). */
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-style: normal; font-display: swap; src: url("assets/fonts/BeVietnamPro-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-style: italic; font-display: swap; src: url("assets/fonts/BeVietnamPro-Italic.ttf") format("truetype"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 500; font-style: normal; font-display: swap; src: url("assets/fonts/BeVietnamPro-Medium.ttf") format("truetype"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-style: normal; font-display: swap; src: url("assets/fonts/BeVietnamPro-SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 700; font-style: normal; font-display: swap; src: url("assets/fonts/BeVietnamPro-Bold.ttf") format("truetype"); }
+
 /*=============== TOKENS ===============*/
 :root {
   --bg: #faf9f6;
@@ -24,12 +32,12 @@
   --border: var(--rule);
   --border-strong: var(--rule-strong);
 
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-sans);
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
   --step--1: .9375rem;
-  --step-0: 1.0625rem;
+  --step-0: 1.03rem;
   --step-1: 1.1875rem;
   --step-2: clamp(1.4rem, 1.15rem + 1vw, 1.85rem);
   --step-3: clamp(2rem, 1.4rem + 2.6vw, 3.25rem);
@@ -175,8 +183,8 @@ h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 
 .brand {
   font-family: var(--font-serif);
-  font-size: 1.3rem;
-  font-weight: 500;
+  font-size: 1.15rem;
+  font-weight: 700;
   text-decoration: none;
   letter-spacing: -.01em;
 }
@@ -235,13 +243,16 @@ h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 
 /*=============== TYPE HELPERS ===============*/
 .eyebrow {
-  font-family: var(--font-mono);
-  font-size: .82rem;
-  font-weight: 500;
-  letter-spacing: .06em;
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .1em;
   text-transform: uppercase;
   color: var(--accent);
 }
+.eyebrow::before { content: ""; width: 22px; height: 2px; border-radius: 2px; background: var(--accent); }
 
 .section { padding-block: clamp(4rem, 8vw, 7rem); border-top: 1px solid var(--rule); }
 .section--tight { padding-top: clamp(3rem, 6vw, 5rem); }
@@ -251,10 +262,10 @@ h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 .section__title {
   margin-top: .6rem;
   font-family: var(--font-serif);
-  font-weight: 400;
+  font-weight: 700;
   font-size: var(--step-3);
-  line-height: 1.08;
-  letter-spacing: -.02em;
+  line-height: 1.12;
+  letter-spacing: -.03em;
 }
 
 .section__lead { margin-top: 1rem; color: var(--text-dim); font-size: var(--step-1); line-height: 1.55; }
@@ -266,14 +277,14 @@ em { font-style: italic; }
 
 .hero__title {
   margin-top: 1.2rem;
-  max-width: 17ch;
+  max-width: 19ch;
   font-family: var(--font-serif);
-  font-weight: 400;
+  font-weight: 700;
   font-size: var(--step-4);
-  line-height: 1.04;
-  letter-spacing: -.025em;
+  line-height: 1.08;
+  letter-spacing: -.035em;
 }
-.hero__title em { color: var(--text-dim); }
+.hero__title em { font-style: normal; color: var(--accent); }
 
 .hero__lead {
   margin-top: 1.6rem;
@@ -295,9 +306,11 @@ em { font-style: italic; }
 .proof > div + div { padding-left: 1.25rem; border-left: 1px solid var(--rule); }
 .proof dt {
   font-family: var(--font-serif);
+  font-weight: 700;
   font-size: clamp(2.2rem, 1.6rem + 2vw, 3.2rem);
   line-height: 1;
-  letter-spacing: -.02em;
+  letter-spacing: -.03em;
+  color: var(--accent);
 }
 .proof dd { margin-top: .5rem; color: var(--text-dim); font-size: var(--step--1); max-width: 18ch; }
 
@@ -311,27 +324,39 @@ em { font-style: italic; }
 /*=============== SELECTED WORK ===============*/
 .case {
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
-  gap: clamp(1.5rem, 4vw, 3.5rem);
-  padding-block: clamp(2.5rem, 5vw, 3.75rem);
-  border-top: 1px solid var(--rule);
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  margin-top: 1.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  background: var(--surface);
 }
-.case:first-of-type { border-top-color: var(--rule-strong); }
 
 .case__meta { position: sticky; top: calc(var(--header-h) + 24px); align-self: start; }
-.case__num { font-family: var(--font-serif); font-size: 2.6rem; line-height: 1; color: var(--accent); }
+.case__num {
+  display: inline-grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
 .case__meta dl { margin-top: 1.25rem; display: grid; gap: .9rem; }
 .case__meta dt { font-size: .82rem; font-weight: 600; color: var(--text-faint); }
 .case__meta dd { margin-top: .1rem; font-size: var(--step--1); color: var(--text); }
 
-.case__kind { color: var(--text-faint); font-size: var(--step--1); font-weight: 500; }
+.case__kind { color: var(--accent); font-size: var(--step--1); font-weight: 600; }
 .case__title {
-  margin-top: .35rem;
+  margin-top: .3rem;
   font-family: var(--font-serif);
-  font-weight: 400;
+  font-weight: 700;
   font-size: var(--step-2);
-  line-height: 1.15;
-  letter-spacing: -.015em;
+  line-height: 1.2;
+  letter-spacing: -.02em;
 }
 .case__summary { margin-top: .9rem; max-width: 46rem; font-size: var(--step-1); line-height: 1.55; color: var(--text-dim); }
 
@@ -343,12 +368,12 @@ em { font-style: italic; }
   padding: .25rem .7rem;
   border: 1px solid var(--rule);
   border-radius: 999px;
-  background: var(--surface);
+  background: var(--bg);
   font-size: .85rem;
   color: var(--text-dim);
 }
 
-.case .diagram { margin-top: 1.75rem; }
+.case .diagram { margin-top: 1.75rem; background: var(--bg); }
 
 @media (max-width: 860px) {
   .case { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
@@ -391,10 +416,9 @@ em { font-style: italic; }
 
 .subhead {
   margin: 3rem 0 1rem;
-  font-family: var(--font-mono);
-  font-size: .82rem;
-  font-weight: 500;
-  letter-spacing: .06em;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .1em;
   text-transform: uppercase;
   color: var(--text-faint);
 }
@@ -453,7 +477,7 @@ em { font-style: italic; }
   position: sticky;
   top: calc(var(--header-h) + 24px);
 }
-.chart__title { font-family: var(--font-serif); font-weight: 400; font-size: 1.45rem; }
+.chart__title { font-family: var(--font-serif); font-weight: 700; font-size: 1.3rem; letter-spacing: -.02em; }
 .chart__sub { margin-top: .4rem; color: var(--text-faint); font-size: var(--step--1); }
 
 .bars { margin-top: 1.5rem; display: grid; gap: .65rem; }
@@ -506,17 +530,18 @@ em { font-style: italic; }
 .contact__title {
   margin-top: .8rem;
   font-family: var(--font-serif);
-  font-weight: 400;
+  font-weight: 700;
   font-size: var(--step-4);
-  line-height: 1.05;
-  letter-spacing: -.025em;
+  line-height: 1.08;
+  letter-spacing: -.035em;
 }
-.contact__title em { color: var(--accent); }
+.contact__title em { font-style: normal; color: var(--accent); }
 .contact .section__lead { max-width: 40rem; }
 
 .contact__mail { display: flex; align-items: center; gap: .75rem; margin-top: 2.25rem; flex-wrap: wrap; }
 .contact__mail a {
   font-family: var(--font-serif);
+  font-weight: 600;
   font-size: clamp(1.5rem, 1rem + 2.4vw, 2.6rem);
   text-decoration: underline;
   text-decoration-thickness: 1px;

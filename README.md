@@ -246,7 +246,7 @@ index.html   markup, chart and nine architecture diagrams (inline SVG)
 style.css    design tokens, editorial layout, light/dark themes, diagrams, chart
 main.js      theme toggle, mobile nav, scroll spy, copy email, reveal + chart draw-in
 cv.html      the CV, rendered to assets/Phuong-Tran-CV.pdf
-assets/      CV PDF
+assets/      CV PDF and the self-hosted Be Vietnam Pro fonts (SIL OFL)
 ```
 
 The charts are plain HTML and CSS and the diagrams are hand-authored inline SVG &mdash; no
