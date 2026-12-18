@@ -33,9 +33,13 @@ Deep backend expertise in **.NET** with clean / layered / hexagonal architecture
 across **React / Next.js, Angular, Vue and Svelte**, and cloud-native on **Azure and AWS** with IaC,
 CI/CD and structured observability.
 
-**Currently** building Travel Suite solo as full-stack developer and product owner (Sep 2026 – present): a hotel and
-domestic tour booking platform with internal operations, on Cloudflare Workers, Next.js and PostgreSQL, with payOS/VietQR
-payments, a VAT-ready ledger and an omnichannel CRM.
+**Currently** building and running three live products solo, with AI coding agents:
+
+| Product | What it is | Built with |
+| --- | --- | --- |
+| **[Ghiền Trip](https://ghientrip.com)** | Hotel, tour and combo booking across 18 Vietnamese destinations, on Travel Suite, the platform I built underneath it (admin, desk, staff mobile and B2B apps) | `Cloudflare Workers` `Next.js` `PostgreSQL` `payOS / VietQR` `MCP` |
+| **[tienganh.cc](https://tienganh.cc)** | English learning that follows Vietnam's national textbooks, for preschool to Grade 12, certificate learners, parents and teachers | `React` `Cloudflare R2` `ElevenLabs` `Headless Chrome` |
+| **[noteme](https://noteme.cc)** | Calendar, tasks and notes with an AI assistant that works on them over MCP, on web, desktop and Android | `Cloudflare Workers` `Hono` `D1` `Durable Objects` `Tauri 2` `Expo` |
 
 **Also** architect engineer on an AI-driven enterprise procurement platform (team of 10):
 .NET microservices and Next.js micro-frontends, infrastructure for the whole project in Terraform
@@ -52,7 +56,7 @@ Counted from the dated project history in my CV, not rounded up.
 
 | | | | |
 |---|---|---|---|
-| **118** months of .NET in production | **18** projects delivered | **12** people in the largest team | **11** domains |
+| **118** months of .NET in production | **20** projects delivered | **12** people in the largest team | **11** domains |
 
 **Months of project time per technology** &mdash; parallel projects mean these sum past the 98 months of dated project history:
 
@@ -171,7 +175,8 @@ Serilog            ██████████                               
 
 | Years | Setting | Focus |
 | --- | --- | --- |
-| **2026 – present** | Sole full-stack developer & product owner | Travel Suite: hotel and tour booking platform with internal operations, on Cloudflare Workers |
+| **Dec 2026 – present** | Founder & sole developer | Own products: tienganh.cc (English learning) and noteme (AI-native calendar, tasks and notes) |
+| **Sep 2026 – present** | Sole full-stack developer & product owner | Ghiền Trip on Travel Suite: hotel and tour booking platform with internal operations, on Cloudflare Workers |
 | **2025 – present** | Architect engineer | Enterprise procurement platform: .NET microservices + Next.js micro-frontends, project-wide Terraform/Azure infrastructure, CI/CD, observability |
 | **Jan – May 2026** | Sole full-stack developer | Clinic CRM built from scratch: desktop + web apps, real-time call mirroring and patient lookup, .NET 10, RingCentral, Tebra |
 | **2024 – 2025** | Product delivery partner | Consumer, PropTech, gaming and fintech products; led a small team |
@@ -219,8 +224,8 @@ Happy to walk through any of it in detail — architecture, trade-offs, what bro
   in Terraform across four isolated environments
 - **Team** — code review, mentoring, leading small teams, architect on a team of ten, and writing
   the docs nobody else writes
-- **AI** — LLM API integration (Google Gemini), cost-capped AI features, AI image generation and forecasting;
-  developer tools: GitHub Copilot, Cursor, Claude and Windsurf. English: upper intermediate (B2)
+- **AI** — MCP servers with OAuth 2.1, LLM API integration (Google Gemini, Workers AI), cost-capped AI features,
+  AI image generation and forecasting; developer tools: Claude Code, GitHub Copilot, Cursor and Windsurf. English: upper intermediate (B2)
 
 ---
 
@@ -242,9 +247,9 @@ This repo is the source of [phuongfullstack.github.io](https://phuongfullstack.g
 dependency-free portfolio served straight from GitHub Pages.
 
 ```
-index.html   markup, chart and nine architecture diagrams (inline SVG)
+index.html   markup, chart and eleven architecture diagrams (inline SVG)
 style.css    design tokens, editorial layout, light/dark themes, diagrams, chart
-main.js      theme toggle, mobile nav, scroll spy, copy email, reveal + chart draw-in
+main.js      theme toggle, mobile nav, scroll spy, copy email, project filters, reveal + chart draw-in
 cv.html      the CV, rendered to assets/Phuong-Tran-CV.pdf
 assets/      CV PDF and the self-hosted Be Vietnam Pro fonts (SIL OFL)
 ```
