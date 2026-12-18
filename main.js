@@ -201,7 +201,7 @@
   /*=============== REVEAL + CHART DRAW-IN ===============*/
   // Without IntersectionObserver (or with reduced motion) everything is
   // simply shown, so nothing can get stuck invisible.
-  var revealTargets = document.querySelectorAll('.section__head, .product, .case, .proj, .xp, .skill, .chart, .about, .contact__inner > *');
+  var revealTargets = document.querySelectorAll('.section__head, .tri__item, .proof, .product, .case, .proj, .xp, .kit, .chart, .about, .contact__inner > *');
   var charts = document.querySelectorAll('.bars');
 
   if ('IntersectionObserver' in window && !reduced) {
